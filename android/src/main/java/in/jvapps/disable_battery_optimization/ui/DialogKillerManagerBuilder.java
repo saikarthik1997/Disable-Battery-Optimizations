@@ -235,11 +235,12 @@ public class DialogKillerManagerBuilder {
                 helpImageRes = KillerManager.getDevice().getHelpImageNotification();
                 break;
         }
+        helpImageView.setVisibility(View.GONE); //hide the image
 
-        if (helpImageRes != 0) {
-            helpImageView.setImageResource(helpImageRes);
-        }else{
-            helpImageView.setVisibility(View.GONE);
-        }
+        // if (helpImageRes != 0) {
+        //     helpImageView.setImageResource(helpImageRes);
+        // }else{
+        //     helpImageView.setVisibility(View.GONE);
+        // }
     }
 }
