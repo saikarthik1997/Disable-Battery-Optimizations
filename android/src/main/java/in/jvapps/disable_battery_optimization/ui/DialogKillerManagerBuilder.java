@@ -1,6 +1,7 @@
 package in.jvapps.disable_battery_optimization.ui;
 
 import android.content.Context;
+import android.graphics.Color;
 import android.view.View;
 import android.widget.CheckBox;
 import android.widget.CompoundButton;
@@ -143,6 +144,8 @@ public class DialogKillerManagerBuilder {
 
         builder.positiveText(positiveBtnStr)
                 .customView(R.layout.md_dialog_custom_view, false)
+                .positiveColor(Color.parseColor("#24B4B3"))
+                .negativeColor(Color.parseColor("#49565F"))
                 .onPositive(new MaterialDialog.SingleButtonCallback() {
                     @Override
                     public void onClick(@NonNull MaterialDialog dialog, @NonNull DialogAction which) {
@@ -162,11 +165,7 @@ public class DialogKillerManagerBuilder {
                     }
                 });
 
-        if (iconRes != -1) {
-            builder.iconRes(iconRes);
-        } else {
-            builder.iconRes(android.R.drawable.ic_dialog_alert);
-        }
+        // No icon — keep dialog clean
 
         if (titleResMessage != -1) {
             builder.title(titleResMessage);
